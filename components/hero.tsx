@@ -6,7 +6,7 @@ import styles from "./hero.module.css";
 // One original, unretouched photograph across every viewport.
 const heroPortrait = {
   src: "/images/ana-hero.jpg",
-  alt: "Retrato de Ana Beatriz Torres sorrindo, de roupa vinho de um ombro só, em frente a parede escura e porta de madeira",
+  alt: "Retrato de Ana Beatriz Torres sorrindo, de vestido preto, olhando para a câmera",
 };
 
 export function Hero() {
