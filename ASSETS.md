@@ -3,8 +3,10 @@
 Fotos reais do Instagram @nutribiatorres, limpas de todo texto sobreposto
 (removido via edição de imagem, sem alterar a pessoa) e inspecionadas:
 
-- `public/images/ana-hero.jpg` — de roupa vinho de um ombro só, em frente a
-  parede escura e porta de madeira (post DfU3i2AoJ-J, texto removido).
+- `public/images/ana-hero.jpg` — retrato de vestido preto com medalhão
+  prateado, rosto centralizado, fundo de estúdio neutro desfocado em tons
+  vinho/marrom (gerado a partir da foto real do post DhGCuy-nsx0, mesma
+  pessoa/roupa, ambiente removido; inspecionado).
 - `public/images/ana-sobre.jpg` — trabalhando no notebook em uma mesa, de
   blusa preta (post Dgu2hXckpKC, textos removidos).
 - `public/images/ana-editorial.jpg` — sentada em um sofá, de vestido preto
